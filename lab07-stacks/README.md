@@ -26,7 +26,7 @@ Sorted array is: < 1 3 8 16 19 21 28 72 85 97 >
 [`problem2-min-stack/`](problem2-min-stack) · run `java FindMinInStack`
 
 A stack with `push`, `pop` and `min`, all in O(1) time. `MyStackWithMin` extends
-`java.util.Stack<Integer>` and keeps a second, private stack of minimums: `push` also pushes onto
+`java.util.Stack<Integer>` and keeps a second, internal stack of minimums: `push` also pushes onto
 it when the new value is a new minimum, `pop` also pops it when the minimum leaves, and `min()`
 just peeks at it. It trades a little extra memory for constant-time minimums, and handles an empty
 stack without crashing.
