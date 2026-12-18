@@ -1,6 +1,6 @@
-# Java Data Structures and Algorithms
+# Data Structures and Algorithms Using Java
 
-Data structures and algorithms in Java, built from their abstract data types (ADTs) up: bags on
+Data structures and algorithms using Java, built from their abstract data types (ADTs) up: bags on
 arrays and on linked nodes, stacks, a stack that returns its minimum in O(1), dynamic programming
 and recursion, along with the object-oriented design they rest on (interfaces, generics,
 inheritance, encapsulation and polymorphism).
@@ -22,7 +22,7 @@ inheritance, encapsulation and polymorphism).
 ## Structure
 
 ```
-java-data-structures/
+data-structures-and-algorithms/
 ├── lab02-classes-and-inheritance/
 │   ├── README.md
 │   ├── problem1-motor-boat/
