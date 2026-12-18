@@ -3,6 +3,8 @@
 Three ways to avoid doing work twice or doing it blindly: building answers up from smaller ones,
 walking two linked lists in step, and generating only the arrangements that can still be valid.
 
+**Report:** [report.pdf](report.pdf), my full write-up for this lab with the approach, results and output screenshots.
+
 ## Problem 1: Tile arrangements
 
 [`problem1-tile-arrangements/`](problem1-tile-arrangements) · run `java TileArrangements`

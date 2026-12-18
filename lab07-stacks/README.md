@@ -3,6 +3,8 @@
 Using the stack, a last-in-first-out structure, to do real work: sorting with stacks alone, and
 a stack that knows its minimum instantly.
 
+**Report:** [report.pdf](report.pdf), my full write-up for this lab with the approach, results and output screenshots.
+
 ## Problem 1: Stack sort
 
 [`problem1-stack-sort/`](problem1-stack-sort) · run `java StackSort`

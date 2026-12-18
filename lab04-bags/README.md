@@ -3,6 +3,8 @@
 The bag ADT, an unordered collection that allows duplicates, used through its interface so the
 calling code depends only on what a bag can do, not how it is built.
 
+**Report:** [report.pdf](report.pdf), my full write-up for this lab with the approach, results and output screenshots.
+
 ## Problem 1: Hydra
 
 [`problem1-hydra/`](problem1-hydra) · run `java Hydra` and enter the starting head size

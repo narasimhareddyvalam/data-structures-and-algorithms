@@ -3,6 +3,8 @@
 Object-oriented foundations in Java: modelling a real object as a class that guards its own state,
 and extending a class so a child changes only the behaviour it needs to.
 
+**Report:** [report.pdf](report.pdf), my full write-up for this lab with the approach, results and output screenshots.
+
 ## Problem 1: Motor boat
 
 [`problem1-motor-boat/`](problem1-motor-boat) · run `java MotorBoatTest`

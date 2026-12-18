@@ -71,22 +71,27 @@ only on what it can do, not how it is built. *n* is the number of items.
 data-structures-and-algorithms/
 ├── lab02-classes-and-inheritance/
 │   ├── README.md
+│   ├── report.pdf
 │   ├── problem1-motor-boat/
 │   └── problem2-school-kid/
 ├── lab04-bags/
 │   ├── README.md
+│   ├── report.pdf
 │   ├── problem1-hydra/
 │   └── problem2-course-manager/
 ├── lab06-linked-bags/
 │   ├── README.md
+│   ├── report.pdf
 │   ├── problem1-linked-bag-extensions/
 │   └── problem2-counting-bag/
 ├── lab07-stacks/
 │   ├── README.md
+│   ├── report.pdf
 │   ├── problem1-stack-sort/
 │   └── problem2-min-stack/
 └── lab09-dynamic-programming-and-recursion/
     ├── README.md
+    ├── report.pdf
     ├── problem1-tile-arrangements/
     ├── problem2-linked-list-intersection/
     └── problem3-table-seating/

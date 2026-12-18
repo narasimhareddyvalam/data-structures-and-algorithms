@@ -3,6 +3,8 @@
 The same bag ADT as Lab 4, now built on a chain of linked nodes instead of an array: one ADT, two
 very different implementations.
 
+**Report:** [report.pdf](report.pdf), my full write-up for this lab with the approach, results and output screenshots.
+
 ## Problem 1: Linked bag extensions
 
 [`problem1-linked-bag-extensions/`](problem1-linked-bag-extensions) · run `java BagExtensionsTest`
